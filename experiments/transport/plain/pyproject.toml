@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "movifed-transporte-real"
+version = "1.0.0"
+description = "MoViFed -- fisiológico sobre el motor de despliegue real de Flower (SuperLink/SuperNode), no la simulación en un solo proceso."
+license = "Apache-2.0"
+dependencies = [
+    "flwr[simulation]>=1.31.0",
+    "torch",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.flwr.app]
+publisher = "movifed"
+
+[tool.flwr.app.components]
+serverapp = "servidor:app"
+clientapp = "cliente:app"
+
+[tool.flwr.app.config]
+num-server-rounds = 5
+num-partitions = 3
+epocas-locales = 1

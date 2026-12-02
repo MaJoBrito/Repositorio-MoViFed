@@ -1,0 +1,6 @@
+# Exploración GAN opcional; no interviene en los entrenamientos definitivos.
+-r requirements.txt
+torchvision==0.26.0+cu128
+tqdm==4.69.0
+# imageio se importa para exportar GIF; la fuente no fija una versión.
+imageio

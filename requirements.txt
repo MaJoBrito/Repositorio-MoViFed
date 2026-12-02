@@ -1,0 +1,21 @@
+# Motor científico. Versiones de 02_Codigo/requirements-movifed.txt del proyecto fuente.
+# Python utilizado por ese entorno: 3.12.10. No instalar junto al entorno TensorFlow.
+--extra-index-url https://download.pytorch.org/whl/cu128
+flwr==1.31.0
+numpy==2.3.5
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+ultralytics==8.4.175
+opencv-python==5.0.0.93
+librosa==1.0.0
+soundfile==0.14.0
+matplotlib==3.11.2
+psutil==7.2.2
+imageio-ffmpeg==0.6.0
+tqdm==4.69.0
+neurokit2==0.3.0
+cryptography==46.0.7
+tomli_w==1.2.0

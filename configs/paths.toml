@@ -1,0 +1,6 @@
+# Rutas relativas a la raíz del repositorio. No contiene datos ni rutas personales.
+# Las variables MOVIFED_DATA_ROOT, MOVIFED_CACHE_ROOT y MOVIFED_SECOND_CASE_ROOT prevalecen.
+[paths]
+data_root = "data"
+cache_root = ".cache"
+second_case_root = "data/second_case"

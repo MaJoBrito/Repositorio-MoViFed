@@ -1,0 +1,18 @@
+# Extractor YAMNet y referencia Keras. Entorno separado del motor PyTorch.
+# Pines de 02_Codigo/requirements-venv_tf.txt, incluidos Hub y tf-keras documentados allí.
+tensorflow==2.21.0
+tensorflow-hub==0.16.1
+tf-keras==2.21.0
+keras==3.15.1
+numpy==2.5.3
+protobuf==7.36.2
+pandas==3.0.5
+psutil==7.2.2
+imageio-ffmpeg==0.6.0
+setuptools==80.9.0
+# Utilizados por los notebooks de audio; versiones de las fuentes o del entorno inspeccionado.
+scikit-learn==1.9.0
+librosa==1.0.0
+soundfile==0.14.0
+huggingface-hub==1.24.0
+tqdm==4.69.0

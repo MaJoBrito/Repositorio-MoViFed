@@ -1,0 +1,4 @@
+# Herramienta de ejecución: versión observada en el entorno inspeccionado.
+nbformat==5.11.1
+# No se encontró una versión fijada del servidor Jupyter en el entorno original.
+jupyterlab

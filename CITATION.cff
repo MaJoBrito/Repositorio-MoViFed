@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si utiliza este código en su investigación, cite el trabajo con los metadatos siguientes."
+type: software
+title: "MoViFed: Marco de Aprendizaje Federado Multimodal para la Detección Automática de Violencia Física Doméstica en Dispositivos Edge"
+authors:
+  - family-names: "Brito Machicela"
+    given-names: "María José"
+  - family-names: "Maza Parapi"
+    given-names: "Andrea Jackeline"

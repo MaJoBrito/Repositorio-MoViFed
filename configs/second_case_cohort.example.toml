@@ -1,0 +1,4 @@
+# Copiar fuera del repositorio a MOVIFED_SECOND_CASE_ROOT/cohort.toml.
+# Completar con la selección del protocolo externo autorizado; no distribuir identidades.
+[participant_groups]
+# excluded_from_victim = [ ... identificadores del conjunto externo ... ]
