@@ -1,14 +1,26 @@
 # MoViFed
 
+**Marco de Aprendizaje Federado Multimodal para la Detección Automática de Violencia Física Doméstica en Dispositivos Edge**
+
+Universidad de Cuenca\
+Facultad de Ingeniería\
+Carrera de Computación
+
+Repositorio oficial: [MaJoBrito/Repositorio-MoViFed](https://github.com/MaJoBrito/Repositorio-MoViFed).
+
 ## Descripción del proyecto
 
-MoViFed es el código de investigación del trabajo de titulación **Marco de Aprendizaje Federado Multimodal para la Detección Automática de Violencia Física Doméstica en Dispositivos Edge**. Estudia clasificadores por modalidad, entrenamiento federado y fusión tardía en un entorno simulado. No constituye un sistema validado para su despliegue en hogares reales.
+MoViFed es un marco de aprendizaje federado multimodal desarrollado como parte de un trabajo de titulación de la carrera de Computación de la Universidad de Cuenca.
+
+El marco integra tres modalidades de entrada: audio, video y señales fisiológicas, mediante modelos ligeros, entrenamiento federado independiente por modalidad y una estrategia de fusión tardía. Su diseño busca reducir la transferencia de datos sensibles y responder a las restricciones computacionales de los dispositivos edge.
+
+La implementación fue evaluada en un entorno de simulación y constituye una base de referencia para futuras investigaciones. No corresponde a un sistema validado para su despliegue en hogares reales.
 
 ## Arquitectura general
 
-- **Audio:** YAMNet congelado y una cabeza de clasificación sobre sus embeddings.
+- **Audio:** YAMNet congelado y un clasificador ligero sobre sus embeddings.
 - **Video:** YOLOv8n-pose congelado y un clasificador temporal PoseTCN.
-- **Fisiología:** siete características EDA/PPG del modelo 3A, normalizadas por persona, y regresión logística.
+- **Señales fisiológicas:** siete características EDA/PPG del modelo 3A, normalizadas por persona, y regresión logística.
 
 Los hogares entrenan por modalidad con FedAvg o FedProx. La decisión combina probabilidades calibradas, renormaliza los pesos entre modalidades disponibles y aplica un umbral elegido según el protocolo de validación.
 
@@ -19,7 +31,7 @@ movifed/       Modelos, señales, federación, particiones, fusión y métricas
 experiments/   Preparación, entrenamiento, escenarios y evaluación
 configs/       Rutas y planes experimentales
 scripts/       Ejecutor y comprobación de publicación
-tests/         Pruebas pequeñas sin datasets
+tests/         Pruebas unitarias sin datasets
 docs/          Protocolo, fuentes de datos y reproducibilidad
 ```
 
@@ -62,15 +74,15 @@ python -B -m unittest discover -s tests -v
 
 ## Reproducibilidad y limitaciones
 
-Los clientes de la simulación se ejecutan secuencialmente. La fisiología se empareja con los audiovisuales por clase, sin sincronización real. Además, faltan algunas alineaciones y fuentes de las tablas fisiológicas históricas: el repositorio no permite reconstruir toda la cadena únicamente con datos públicos. [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) detalla estas limitaciones y las diferencias entre protocolos.
+Los clientes de la simulación se ejecutan secuencialmente. Las señales fisiológicas se emparejan con los audiovisuales por clase, sin sincronización real. Además, faltan algunas alineaciones y fuentes de las tablas fisiológicas históricas: el repositorio no permite reconstruir toda la cadena únicamente con datos públicos. [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) detalla estas limitaciones y las diferencias entre protocolos.
 
-No se ha definido una licencia general. Su aprobación corresponde a las autoras y debe considerar las dependencias y el código reutilizado.
+El repositorio no dispone de una licencia general.
 
-## Autores
+## Autoras
 
 - María José Brito Machicela.
 - Andrea Jackeline Maza Parapi.
 
 ## Citación
 
-Los metadatos de título y autoría están en [CITATION.cff](CITATION.cff). No se incluyen DOI, fecha de publicación ni URL de repositorio sin verificar.
+Para citar MoViFed, utilice los metadatos de [CITATION.cff](CITATION.cff).
